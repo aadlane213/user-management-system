@@ -12,7 +12,7 @@ st.title("User Management System")
 
 menu = st.sidebar.radio(
     "Menu",
-    ["Add User", "List Users", "Update User", "Delete User", "Search User"]
+    ["Add User", "List of Users", "Update User", "Delete User", "Search User"]
 )
 
 # =========================
